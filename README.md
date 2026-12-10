@@ -1,19 +1,12 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Abdullah Al Jubair - Mobile &amp; Systems Engineer, Application Security" width="100%" />
+<a href="https://abdullahaljubair.web.app"><img src="./assets/hero-banner.svg" alt="Abdullah Al Jubair - Mobile &amp; Systems Engineer, Application Security" width="100%" /></a>
 
-<br/>
+<a href="https://www.linkedin.com/in/abdullah-al-jubair01/"><img src="./assets/about-android.svg" alt="About: mobile systems and AppSec" width="100%" /></a>
 
-<img src="./assets/engineering-loop.svg" alt="Engineering loop: client core, AppSec and RE audit, edge and signed delivery" width="100%" />
+<a href="https://github.com/arxeos-systems"><img src="./assets/engineering-loop.svg" alt="Engineering loop: Android and Flutter client, Frida, Ghidra and AppSec audit, hardened edge and signed delivery" width="100%" /></a>
 
 </div>
-
-## About
-
-Mobile & Systems Engineer focused on Application Security, building at [@arxeos-systems](https://github.com/arxeos-systems).
-I ship Flutter and native Android clients, back them with Node.js and Cloudflare edge services, and audit them the way an attacker would.
-
-> *"Trust the code. Verify the request."*
 
 ## Stack
 
@@ -43,12 +36,11 @@ I ship Flutter and native Android clients, back them with Node.js and Cloudflare
 
 ## Featured repositories
 
-<div align="center">
-<img src="./assets/featured-repos.svg" alt="Featured repositories: ARXVEIL-Distribution and AMN-Distribution" width="100%" />
-</div>
-
-- **[ARXVEIL-Distribution](https://github.com/abdullahaljubair001/ARXVEIL-Distribution)** — Official release distribution & integrity verification channel for ARXVEIL mobile builds.
-- **[AMN-Distribution](https://github.com/abdullahaljubair001/AMN-Distribution)** — Public release artifacts, checksums, and delivery pipeline for AMN client builds.
+<p align="center">
+  <a href="https://github.com/abdullahaljubair001/ARXVEIL-Distribution"><img src="./assets/repo-arxveil.svg" alt="ARXVEIL-Distribution repository" width="48%" /></a>
+  &nbsp;
+  <a href="https://github.com/abdullahaljubair001/AMN-Distribution"><img src="./assets/repo-amn.svg" alt="AMN-Distribution repository" width="48%" /></a>
+</p>
 
 <details>
 <summary><b>Security & Engineering Doctrine</b></summary>
