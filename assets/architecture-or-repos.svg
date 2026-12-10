@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="180" viewBox="0 0 960 180" role="img" aria-label="Public repositories: ARXVEIL-Distribution and AMN-Distribution">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A121A"/>
+      <stop offset="100%" stop-color="#070B10"/>
+    </linearGradient>
+    <filter id="cardGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0.8 0  0 0 0 0 0  0 0 0 0.3 0"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="textGlow">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      @keyframes borderPulse { 0%,100% { opacity:0.3; } 50% { opacity:0.6; } }
+      @keyframes shimmer { 0% { transform:translateX(-100%); } 100% { transform:translateX(100%); } }
+      .mono { font-family: 'SF Mono', 'Fira Code', 'Monospace', monospace; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="180" fill="#070B10"/>
+
+  <!-- Top accent line -->
+  <line x1="0" y1="0" x2="960" y2="0" stroke="#00E5A0" stroke-width="1" opacity="0.4">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="3s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Left card: ARXVEIL-Distribution -->
+  <g transform="translate(40, 20)">
+    <!-- Card background -->
+    <rect x="0" y="0" width="420" height="140" rx="8" fill="url(#cardGrad)" stroke="#00E5A0" stroke-width="1" opacity="0.4" filter="url(#cardGlow)">
+      <animate attributeName="stroke-opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Repo icon (geometric shield) -->
+    <g transform="translate(20, 20)" filter="url(#textGlow)">
+      <path d="M12 2 L28 2 L34 8 L34 22 L24 30 L14 30 L4 22 L4 8 Z" fill="none" stroke="#00E5A0" stroke-width="2" stroke-dasharray="100" stroke-dashoffset="100">
+        <animate attributeName="stroke-dashoffset" from="100" to="0" dur="1.5s" fill="freeze" begin="0.2s"/>
+      </path>
+      <path d="M12 8 L28 8 L32 14 L24 20 L16 14 L12 8 Z" fill="#00E5A0" opacity="0">
+        <animate attributeName="opacity" from="0" to="0.15" dur="1s" fill="freeze" begin="1s"/>
+      </path>
+    </g>
+
+    <!-- Repo name -->
+    <text x="70" y="42" class="mono" font-size="16px" font-weight="600" fill="#E8EDF2" opacity="0">
+      ARXVEIL-Distribution
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" fill="freeze" begin="0.8s"/>
+    </text>
+
+    <!-- Visibility badge -->
+    <rect x="70" y="50" width="58" height="18" rx="3" fill="#00E5A0" stroke="#00E5A0" stroke-width="1" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" fill="freeze" begin="1.0s"/>
+    </rect>
+    <text x="84" y="63" class="mono" font-size="10px" font-weight="600" fill="#00E5A0" opacity="0">PUBLIC
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" fill="freeze" begin="1.0s"/>
+    </text>
+
+    <!-- Description -->
+    <text x="20" y="88" class="mono" font-size="12px" fill="#9AA4B2" opacity="0">
+      Public release &amp; distribution channel for the ARXVEIL mobile platform
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" fill="freeze" begin="1.2s"/>
+    </text>
+
+    <!-- Tech tags -->
+    <g transform="translate(20, 108)" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" fill="freeze" begin="1.4s"/>
+      <rect x="0" y="0" width="50" height="16" rx="2" fill="#8AB4F8" opacity="0.15" stroke="#8AB4F8" stroke-width="0.5"/>
+      <text x="10" y="11" class="mono" font-size="9px" fill="#8AB4F8">Flutter</text>
+      <rect x="55" y="0" width="45" height="16" rx="2" fill="#FFB340" opacity="0.15" stroke="#FFB340" stroke-width="0.5"/>
+      <text x="62" y="11" class="mono" font-size="9px" fill="#FFB340">Dart</text>
+      <rect x="105" y="0" width="50" height="16" rx="2" fill="#00E5A0" opacity="0.15" stroke="#00E5A0" stroke-width="0.5"/>
+      <text x="112" y="11" class="mono" font-size="9px" fill="#00E5A0">Kotlin</text>
+    </g>
+
+    <!-- Shimmer effect -->
+    <rect x="0" y="0" width="420" height="140" rx="8" fill="url(#shimmerGrad)" opacity="0">
+      <animate attributeName="opacity" values="0;0.1;0" dur="3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="-420,0;420,0" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5A0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5A0" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#00E5A0" stop-opacity="0"/>
+    </linearGradient>
+  </g>
+
+  <!-- Right card: AMN-Distribution -->
+  <g transform="translate(500, 20)">
+    <!-- Card background -->
+    <rect x="0" y="0" width="420" height="140" rx="8" fill="url(#cardGrad)" stroke="#8AB4F8" stroke-width="1" opacity="0.4" filter="url(#cardGlow)">
+      <animate attributeName="stroke-opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite" begin="0.5s"/>
+    </rect>
+
+    <!-- Repo icon (geometric box) -->
+    <g transform="translate(20, 20)" filter="url(#textGlow)">
+      <path d="M4 4 L32 4 L32 28 L4 28 Z M4 4 L10 10 L38 10 L32 4 M32 28 L38 34 L10 34 L4 28 M4 28 L10 34" fill="none" stroke="#8AB4F8" stroke-width="2" stroke-dasharray="120" stroke-dashoffset="120">
+        <animate attributeName="stroke-dashoffset" from="120" to="0" dur="1.5s" fill="freeze" begin="0.7s"/>
+      </path>
+      <path d="M8 8 L28 8 L28 24 L8 24 Z" fill="#8AB4F8" opacity="0">
+        <animate attributeName="opacity" from="0" to="0.1" dur="1s" fill="freeze" begin="1.5s"/>
+      </path>
+    </g>
+
+    <!-- Repo name -->
+    <text x="70" y="42" class="mono" font-size="16px" font-weight="600" fill="#E8EDF2" opacity="0">
+      AMN-Distribution
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" fill="freeze" begin="1.3s"/>
+    </text>
+
+    <!-- Visibility badge -->
+    <rect x="70" y="50" width="58" height="18" rx="3" fill="#8AB4F8" stroke="#8AB4F8" stroke-width="1" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" fill="freeze" begin="1.5s"/>
+    </rect>
+    <text x="84" y="63" class="mono" font-size="10px" font-weight="600" fill="#8AB4F8" opacity="0">PUBLIC
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" fill="freeze" begin="1.5s"/>
+    </text>
+
+    <!-- Description -->
+    <text x="20" y="88" class="mono" font-size="12px" fill="#9AA4B2" opacity="0">
+      Official release &amp; distribution hub for AMN client builds
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" fill="freeze" begin="1.7s"/>
+    </text>
+
+    <!-- Tech tags -->
+    <g transform="translate(20, 108)" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" fill="freeze" begin="1.9s"/>
+      <rect x="0" y="0" width="55" height="16" rx="2" fill="#8AB4F8" opacity="0.15" stroke="#8AB4F8" stroke-width="0.5"/>
+      <text x="10" y="11" class="mono" font-size="9px" fill="#8AB4F8">Node.js</text>
+      <rect x="60" y="0" width="50" height="16" rx="2" fill="#00E5A0" opacity="0.15" stroke="#00E5A0" stroke-width="0.5"/>
+      <text x="67" y="11" class="mono" font-size="9px" fill="#00E5A0">TypeScript</text>
+      <rect x="115" y="0" width="50" height="16" rx="2" fill="#FF6B6B" opacity="0.15" stroke="#FF6B6B" stroke-width="0.5"/>
+      <text x="122" y="11" class="mono" font-size="9px" fill="#FF6B6B">Cloudflare</text>
+    </g>
+
+    <!-- Shimmer effect -->
+    <rect x="0" y="0" width="420" height="140" rx="8" fill="url(#shimmerGrad2)" opacity="0">
+      <animate attributeName="opacity" values="0;0.1;0" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+      <animateTransform attributeName="transform" type="translate" values="-420,0;420,0" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+    </rect>
+    <linearGradient id="shimmerGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8AB4F8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#8AB4F8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#8AB4F8" stop-opacity="0"/>
+    </linearGradient>
+  </g>
+
+  <!-- Bottom accent line -->
+  <line x1="0" y1="180" x2="960" y2="180" stroke="#8AB4F8" stroke-width="1" opacity="0.3">
+    <animate attributeName="opacity" values="0.1;0.4;0.1" dur="3s" repeatCount="indefinite" begin="1s"/>
+  </line>
+</svg>
