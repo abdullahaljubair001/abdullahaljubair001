@@ -1,70 +1,81 @@
-# Abdullah Al Jubair
+<div align="center">
 
-**Mobile & Backend Developer • AppSec Enthusiast**  
-`@abdullahaljubair001`  •  Org: `@arxeos-systems`
+<img src="./assets/hero-banner.svg" alt="Abdullah Al Jubair - Mobile &amp; Systems Engineer, Application Security" width="100%" />
 
----
+<br/>
 
-## $ whoami
+<img src="./assets/engineering-loop.svg" alt="Engineering loop: client core, AppSec and RE audit, edge and signed delivery" width="100%" />
 
-```
-Abdullah Al Jubair | @abdullahaljubair001
-Mobile & Backend Developer • AppSec Enthusiast
-Org: @arxeos-systems
-Stack: Flutter · Kotlin · Node.js · TypeScript · Cloudflare
-Focus: Mobile Engineering · Reverse Engineering · Application Security
-"Trust the code. Verify the request."
-```
+</div>
 
----
+## About
 
-## Tech Arsenal
+Mobile & Systems Engineer focused on Application Security, building at [@arxeos-systems](https://github.com/arxeos-systems).
+I ship Flutter and native Android clients, back them with Node.js and Cloudflare edge services, and audit them the way an attacker would.
 
-### Mobile & Backend
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+> *"Trust the code. Verify the request."*
 
-### Security & Tooling
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6B35?style=flat-square&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-000000?style=flat-square&logo=owasp&logoColor=white)
+## Stack
 
----
+**Mobile & Backend / Edge**
 
-## Public Work
+![Flutter](https://img.shields.io/badge/Flutter-0D1422?style=flat-square&logo=flutter&logoColor=38BDF8)
+![Dart](https://img.shields.io/badge/Dart-0D1422?style=flat-square&logo=dart&logoColor=38BDF8)
+![Kotlin](https://img.shields.io/badge/Kotlin-0D1422?style=flat-square&logo=kotlin&logoColor=00E5FF)
+![Android](https://img.shields.io/badge/Android-0D1422?style=flat-square&logo=android&logoColor=10B981)
+![Java](https://img.shields.io/badge/Java-0D1422?style=flat-square&logo=openjdk&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-0D1422?style=flat-square&logo=nodedotjs&logoColor=10B981)
+![Express](https://img.shields.io/badge/Express-0D1422?style=flat-square&logo=express&logoColor=F8FAFC)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1422?style=flat-square&logo=typescript&logoColor=38BDF8)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0D1422?style=flat-square&logo=cloudflare&logoColor=00E5FF)
 
-| Repository | Description |
-|------------|-------------|
-| **[ARXVEIL-Distribution](https://github.com/abdullahaljubair001/ARXVEIL-Distribution)** | Public release & distribution channel for the ARXVEIL mobile platform |
-| **[AMN-Distribution](https://github.com/abdullahaljubair001/AMN-Distribution)** | Official release & distribution hub for AMN client builds |
+**AppSec, RE & Tooling**
 
----
+![Python](https://img.shields.io/badge/Python-0D1422?style=flat-square&logo=python&logoColor=38BDF8)
+![Bash](https://img.shields.io/badge/Bash-0D1422?style=flat-square&logo=gnubash&logoColor=10B981)
+![Linux](https://img.shields.io/badge/Linux-0D1422?style=flat-square&logo=linux&logoColor=F8FAFC)
+![Git](https://img.shields.io/badge/Git-0D1422?style=flat-square&logo=git&logoColor=00E5FF)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-0D1422?style=flat-square&logo=burpsuite&logoColor=00E5FF)
+![Wireshark](https://img.shields.io/badge/Wireshark-0D1422?style=flat-square&logo=wireshark&logoColor=38BDF8)
+![Frida](https://img.shields.io/badge/Frida-0D1422?style=flat-square&labelColor=0D1422&color=0D1422)
+![Ghidra](https://img.shields.io/badge/Ghidra-0D1422?style=flat-square&labelColor=0D1422&color=0D1422)
+![OWASP](https://img.shields.io/badge/OWASP_MASVS_/_Top_10-0D1422?style=flat-square&logo=owasp&logoColor=10B981)
+
+## Featured repositories
+
+<div align="center">
+<img src="./assets/featured-repos.svg" alt="Featured repositories: ARXVEIL-Distribution and AMN-Distribution" width="100%" />
+</div>
+
+- **[ARXVEIL-Distribution](https://github.com/abdullahaljubair001/ARXVEIL-Distribution)** — Official release distribution & integrity verification channel for ARXVEIL mobile builds.
+- **[AMN-Distribution](https://github.com/abdullahaljubair001/AMN-Distribution)** — Public release artifacts, checksums, and delivery pipeline for AMN client builds.
 
 <details>
-<summary><strong>AppSec Principles</strong> (click to expand)</summary>
+<summary><b>Security & Engineering Doctrine</b></summary>
 
-- **Server-side validation is non-negotiable** — never trust client input; validate, sanitize, and authorize every request on the server.
-- **Zero-trust client assumptions** — assume the client is compromised; design APIs and data flows to remain safe even when the app is reverse-engineered.
-- **Secret hygiene** — no secrets in repos, builds, or client bundles. Use runtime injection, short-lived tokens, and scoped credentials.
-- **Minimize attack surface** — strip debug endpoints, disable unused features in release builds, enforce certificate pinning where applicable.
-- **Automate the boring stuff** — SAST/DAST in CI, dependency scanning, and automated security tests on every PR.
-- **Break it on purpose** — regular red-team exercises, fuzzing, and manual review of critical paths before shipping.
+<br/>
+
+- **Zero-trust client assumptions.** The device, the network, and the binary are hostile territory. Anything the client sends is verified again on the server.
+- **Defense-in-depth validation.** Validate at every boundary: client, edge, and origin. No single check is allowed to be the only check.
+- **Signed artifact integrity.** Every release ships with checksums and signatures so users can verify what they install before they run it.
+- **Secret hygiene.** No secrets in source, builds, or logs. Scope credentials tightly, rotate them, and assume anything shipped in a client can be extracted.
 
 </details>
 
----
+## Connect
 
-> **Trust the code. Verify the request.**
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1422?style=flat-square&logo=googlechrome&logoColor=00E5FF)](https://abdullahaljubair.web.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1422?style=flat-square&labelColor=0D1422&color=0D1422)](https://www.linkedin.com/in/abdullah-al-jubair01/)
+[![Proton Mail](https://img.shields.io/badge/Proton_Mail-0D1422?style=flat-square&logo=protonmail&logoColor=10B981)](mailto:abdullahaljubair1@proton.me)
+[![Telegram](https://img.shields.io/badge/Telegram-0D1422?style=flat-square&logo=telegram&logoColor=38BDF8)](https://t.me/abdullahaljubair001)
+[![ARXEOS Systems](https://img.shields.io/badge/ARXEOS_Systems-0D1422?style=flat-square&logo=github&logoColor=F8FAFC)](https://github.com/arxeos-systems)
 
-[GitHub Profile](https://github.com/abdullahaljubair001)  •  [ARXEOS Systems](https://github.com/arxeos-systems)
+## Contribution snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdullahaljubair001/abdullahaljubair001/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdullahaljubair001/abdullahaljubair001/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/abdullahaljubair001/abdullahaljubair001/output/github-snake-dark.svg" />
+</picture>
+</div>
