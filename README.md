@@ -2,7 +2,7 @@
 
 <a href="https://abdullahaljubair.web.app"><img src="./assets/hero-banner.svg" alt="Abdullah Al Jubair - Mobile &amp; Systems Engineer, Application Security" width="100%" /></a>
 
-<a href="https://www.linkedin.com/in/abdullah-al-jubair01/"><img src="./assets/about-android.svg" alt="About: mobile systems and AppSec" width="100%" /></a>
+<a href="https://www.linkedin.com/in/theabdullahaljubair/"><img src="./assets/about-android.svg" alt="About: mobile systems and AppSec" width="100%" /></a>
 
 <a href="https://github.com/arxeos-systems"><img src="./assets/engineering-loop.svg" alt="Engineering loop: Android and Flutter client, Frida, Ghidra and AppSec audit, hardened edge and signed delivery" width="100%" /></a>
 
@@ -37,9 +37,9 @@
 ## Featured repositories
 
 <p align="center">
-  <a href="https://github.com/abdullahaljubair001/ARXVEIL-Distribution"><img src="./assets/repo-arxveil.svg" alt="ARXVEIL-Distribution repository" width="48%" /></a>
+  <a href="https://github.com/arxeos-systems/ARXVEIL-Distribution"><img src="./assets/repo-arxveil.svg" alt="ARXVEIL-Distribution repository" width="48%" /></a>
   &nbsp;
-  <a href="https://github.com/abdullahaljubair001/AMN-Distribution"><img src="./assets/repo-amn.svg" alt="AMN-Distribution repository" width="48%" /></a>
+  <a href="https://github.com/arxeos-systems/AMN-Distribution"><img src="./assets/repo-amn.svg" alt="AMN-Distribution repository" width="48%" /></a>
 </p>
 
 <details>
@@ -57,17 +57,17 @@
 ## Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1422?style=flat-square&logo=googlechrome&logoColor=00E5FF)](https://abdullahaljubair.web.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1422?style=flat-square&labelColor=0D1422&color=0D1422)](https://www.linkedin.com/in/abdullah-al-jubair01/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1422?style=flat-square&labelColor=0D1422&color=0D1422)](https://www.linkedin.com/in/theabdullahaljubair/)
 [![Proton Mail](https://img.shields.io/badge/Proton_Mail-0D1422?style=flat-square&logo=protonmail&logoColor=10B981)](mailto:abdullahaljubair1@proton.me)
-[![Telegram](https://img.shields.io/badge/Telegram-0D1422?style=flat-square&logo=telegram&logoColor=38BDF8)](https://t.me/abdullahaljubair001)
+[![Telegram](https://img.shields.io/badge/Telegram-0D1422?style=flat-square&logo=telegram&logoColor=38BDF8)](https://t.me/theabdullahaljubair)
 [![ARXEOS Systems](https://img.shields.io/badge/ARXEOS_Systems-0D1422?style=flat-square&logo=github&logoColor=F8FAFC)](https://github.com/arxeos-systems)
 
 ## Contribution snake
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdullahaljubair001/abdullahaljubair001/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdullahaljubair001/abdullahaljubair001/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/abdullahaljubair001/abdullahaljubair001/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theabdullahaljubair/abdullahaljubair001/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/theabdullahaljubair/abdullahaljubair001/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/theabdullahaljubair/abdullahaljubair001/output/github-snake-dark.svg" />
 </picture>
 </div>
