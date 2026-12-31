@@ -66,8 +66,8 @@
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theabdullahaljubair/abdullahaljubair001/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/theabdullahaljubair/abdullahaljubair001/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/theabdullahaljubair/abdullahaljubair001/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theabdullahaljubair/theabdullahaljubair/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/theabdullahaljubair/theabdullahaljubair/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/theabdullahaljubair/theabdullahaljubair/output/github-snake-dark.svg" />
 </picture>
 </div>
