@@ -58,7 +58,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1422?style=flat-square&logo=googlechrome&logoColor=00E5FF)](https://abdullahaljubair.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1422?style=flat-square&labelColor=0D1422&color=0D1422)](https://www.linkedin.com/in/theabdullahaljubair/)
-[![Proton Mail](https://img.shields.io/badge/Proton_Mail-0D1422?style=flat-square&logo=protonmail&logoColor=10B981)](mailto:abdullahaljubair1@proton.me)
+[![Proton Mail](https://img.shields.io/badge/Proton_Mail-0D1422?style=flat-square&logo=protonmail&logoColor=10B981)](mailto:theabdullahaljubair@proton.me)
 [![Telegram](https://img.shields.io/badge/Telegram-0D1422?style=flat-square&logo=telegram&logoColor=38BDF8)](https://t.me/theabdullahaljubair)
 [![ARXEOS Systems](https://img.shields.io/badge/ARXEOS_Systems-0D1422?style=flat-square&logo=github&logoColor=F8FAFC)](https://github.com/arxeos-systems)
 
